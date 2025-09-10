@@ -1,4 +1,4 @@
-# Dynamic Integration of Preference and Knowledge Status for Knowledge Concept Recommendation in MOOCs
+# Dynamic Integration of Preference and Knowledge Status for Knowledge Concept Recommendation
 
 ## Environments
 <ul>
